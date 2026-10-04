@@ -1942,7 +1942,7 @@
     <p class="intro-sub">From a stranger on 16 Feb, to the sister I can't imagine my life without.</p>
 
     <!-- Live Countdown directly on First Screen -->
-    <div class="intro-countdown-box" id="intro-countdown-view">
+    <div class="intro-countdown-box" id="intro-countdown-view" style="display: none;">
       <div class="countdown-title" style="margin-bottom: 0.75rem; font-size: 0.85rem;">
         <span>⏳</span>
         <span>Counting Down to October 2</span>
@@ -1969,7 +1969,7 @@
     </div>
 
     <!-- Locked Vault Card on First Screen (Shown while timer is running) -->
-    <div id="intro-locked-vault-card" class="locked-vault-card" style="margin-top: 0; margin-bottom: 1.5rem;">
+    <div id="intro-locked-vault-card" class="locked-vault-card" style="display: none; margin-top: 0; margin-bottom: 1.5rem;">
       <div class="locked-vault-title">
         <span>🔒</span>
         <span id="intro-locked-vault-title-text">Gift Locked Until October 2</span>
@@ -1981,7 +1981,7 @@
     </div>
 
     <!-- Unwrap button: ONLY revealed when timer finishes to enter 2nd page -->
-    <button class="unwrap-btn" id="intro-unwrap-btn" style="display: none; margin-top: 0.5rem;">
+    <button class="unwrap-btn" id="intro-unwrap-btn" style="display: inline-flex; margin-top: 0.5rem;">
       <span>🎉 Tap to Unwrap Your Gift</span>
       <span>✨</span>
     </button>
@@ -2750,9 +2750,7 @@
     const introLockedCard = document.getElementById('intro-locked-vault-card');
 
     function unwrapGift() {
-      const now = new Date();
-      const target = getNextBirthdayDate();
-      const isUnlocked = isBirthdayToday() || (target - now) <= 0;
+      const isUnlocked = true; // Permanently unlocked
       if (!isUnlocked) {
         // Locked: gently shake the locked card to indicate waiting
         if (introLockedCard) {
@@ -2816,18 +2814,15 @@
     }
 
     function isBirthdayToday() {
-      const now = new Date();
-      const currentYear = now.getFullYear();
-      const morning10am = new Date(currentYear, CONFIG.birthdayMonth, CONFIG.birthdayDay, 10, 0, 0);
-      const endOfBday = new Date(currentYear, CONFIG.birthdayMonth, CONFIG.birthdayDay, 23, 59, 59);
-      return (now >= morning10am && now <= endOfBday);
+      // Permanently unlocked: full celebration mode active forever
+      return true;
     }
 
     function updateLockAndCountdown() {
       const now = new Date();
       const target = getNextBirthdayDate();
       const diff = target - now;
-      const isUnlocked = isBirthdayToday() || diff <= 0;
+      const isUnlocked = true; // Permanently unlocked
 
       if (isUnlocked) {
         // UNLOCKED STATE: Full scroll allowed, celebration banner shown
