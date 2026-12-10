@@ -40,7 +40,7 @@
     </td>
     <td align="center" width="25%">
       <h3>🚀 6 Project Cards</h3>
-      <sub><b>AI/ML &amp; Full-Stack Showcase</b><br/>TRIAGE, PLC, MachinexAI,<br/>Talent-Nexus, Campus AI &amp; SwarGAN</sub>
+      <sub><b>AI/ML &amp; Full-Stack Showcase</b><br/>TRIAGE, iec-plc-copilot, MachinexAI,<br/>TalentOS-AI, CampusAI-Hub &amp; SwarGAN</sub>
     </td>
     <td align="center" width="25%">
       <h3>🎨 Dark Responsive UI</h3>
@@ -124,10 +124,10 @@ python3 -m http.server 8080
 | Card | Summary in [index.html](index.html) | Tags | Repository |
 |---|---|---|---|
 | **TRIAGE (HCAD-RAG)** | Gated evidence selection & context decoupling for clinical medical RAG using Entity–Relation–Modifier channels, SciSpacy NER, SapBERT + FAISS linking, and PrimeKG hyperedges | `Python` `RAG` `FAISS` `Chroma` `Clinical NLP` | [Nirajd071/TRIAGE](https://github.com/Nirajd071/TRIAGE) |
-| **PLC Multi-Agent System** | Multi-agent AI platform for automated IEC-61131-3 PLC code generation, semantic/safety validation, automated debugging, and OpenPLC simulation | `Python` `FastAPI` `LangGraph` `PostgreSQL` `Docker` | [Nirajd071/PLC](https://github.com/Nirajd071/PLC) |
+| **IEC PLC Copilot** | Multi-agent AI platform for automated IEC-61131-3 PLC code generation, 5-layer safety validation, automated debugging, and virtual simulation | `Python` `FastAPI` `ChromaDB` `PostgreSQL` `Docker` | [Nirajd071/iec-plc-copilot](https://github.com/Nirajd071/iec-plc-copilot) |
 | **MachinexAI** | Predictive maintenance technician cockpit for CNC machines and 3D printers featuring real-time telemetry and diagnostics | `React` `TypeScript` `Vite` `FastAPI` `IoT` | [Nirajd071/MachinexAI](https://github.com/Nirajd071/MachinexAI) |
-| **Talent-Nexus (TalentOS)** | AI-powered talent acquisition SaaS automating resume parsing, candidate match scoring, proctored skill assessments, and hiring workflows | `React` `TypeScript` `Node.js` `MongoDB` `Docker` | [Nirajd071/Talent-Nexus](https://github.com/Nirajd071/Talent-Nexus) |
-| **Campus Assistant** | Multilingual campus AI assistant supporting 12+ languages across a web chat interface, FastAPI backend, and Telegram bot integration | `Python` `FastAPI` `RAG` `Telegram Bot` | [Nirajd071/campus-assistant](https://github.com/Nirajd071/campus-assistant) |
+| **TalentOS-AI** | AI-powered talent acquisition SaaS automating resume parsing, candidate match scoring, proctored skill assessments, and hiring workflows | `React` `TypeScript` `Node.js` `MongoDB` `Docker` | [Nirajd071/TalentOS-AI](https://github.com/Nirajd071/TalentOS-AI) |
+| **CampusAI-Hub** | Multilingual campus AI assistant supporting 12 language codes across a web chat interface, FastAPI NLP/NLLB microservices, and Telegram bot integration | `Python` `FastAPI` `NLLB` `Telegram Bot` | [Nirajd071/CampusAI-Hub](https://github.com/Nirajd071/CampusAI-Hub) |
 | **SwarGANStudio** | Interactive singing-voice style transfer studio combining Demucs vocal separation, AutoVC timbre conversion, and mel-spectrogram analysis | `Python` `PyTorch` `Streamlit` `Audio ML` | [Nirajd071/SwarGANStudio](https://github.com/Nirajd071/SwarGANStudio) |
 
 </details>
