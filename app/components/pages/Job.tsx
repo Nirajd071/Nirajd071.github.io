@@ -1,9 +1,11 @@
-import { experiences } from "@/app/data/portfolio";
+import { experiences, profile } from "@/app/data/portfolio";
 import { formatDate } from "@/app/utils/date";
 import { Slide } from "@/app/animation/Slide";
 import RefLink from "@/app/components/shared/RefLink";
 
 export default function Job() {
+  const schoolCredentials = profile.educationHistory.slice(1);
+
   return (
     <section className="mt-28">
       <Slide delay={0.16}>
@@ -12,7 +14,7 @@ export default function Job() {
             Experience &amp; Education
           </h2>
           <p className="dark:text-zinc-400 text-zinc-600 max-w-2xl">
-            Hands-on engineering experience and academic foundation in Artificial Intelligence &amp; Data Science.
+            Hands-on engineering experience and academic foundation across Janakpur, Nepal and Coimbatore, India.
           </p>
         </div>
       </Slide>
@@ -56,6 +58,31 @@ export default function Job() {
                   ))}
                 </ul>
               </div>
+            </div>
+          ))}
+        </div>
+
+        <div className="grid md:grid-cols-3 grid-cols-1 gap-4 mt-10">
+          {schoolCredentials.map((edu) => (
+            <div
+              key={edu.id}
+              className="dark:bg-primary-bg bg-zinc-50 border dark:border-zinc-800 border-zinc-200 rounded-xl p-5"
+            >
+              <div className="flex items-center justify-between gap-2 text-xs font-mono mb-1.5">
+                <span className="dark:text-primary-color text-tertiary-color font-semibold">
+                  {edu.score}
+                </span>
+                <span className="text-zinc-500">{edu.period}</span>
+              </div>
+              <h3 className="font-incognito text-base font-bold dark:text-white text-zinc-900">
+                {edu.level}
+              </h3>
+              <p className="text-xs font-medium dark:text-zinc-300 text-zinc-700 mt-0.5">
+                {edu.institution}
+              </p>
+              <p className="text-[11px] text-zinc-500 mt-0.5">
+                {edu.board} · {edu.location}
+              </p>
             </div>
           ))}
         </div>

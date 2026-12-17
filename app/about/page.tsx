@@ -24,7 +24,7 @@ export default function About() {
         <div className="order-2 lg:order-none w-full">
           <Slide>
             <h1 className="font-incognito font-semibold tracking-tight sm:text-5xl text-3xl lg:leading-tight mb-8">
-              I&apos;m {profile.fullName}. Based in {profile.location}, building intelligent systems.
+              I&apos;m {profile.fullName}. From Nepal, building reliable AI systems in {profile.location.split(",")[0]}.
             </h1>
 
             <div className="space-y-5 dark:text-zinc-400 text-zinc-600 leading-relaxed text-base">
@@ -34,23 +34,50 @@ export default function About() {
             </div>
 
             <div className="mt-10 p-6 rounded-xl dark:bg-primary-bg bg-zinc-50 border dark:border-zinc-800 border-zinc-200">
-              <h2 className="font-incognito text-xl font-semibold mb-3 dark:text-white text-zinc-900">
-                Education
-              </h2>
-              <div className="flex flex-wrap items-baseline justify-between gap-2">
-                <span className="font-semibold dark:text-zinc-200 text-zinc-800">
-                  {profile.education.institution}
-                </span>
-                <span className="text-xs font-mono dark:text-primary-color text-tertiary-color">
-                  {profile.education.period}
+              <div className="flex flex-wrap items-center justify-between gap-2 mb-5">
+                <h2 className="font-incognito text-2xl font-semibold dark:text-white text-zinc-900">
+                  Academic Background
+                </h2>
+                <span className="text-xs font-mono text-zinc-500">
+                  Janakpur, Nepal → Coimbatore, India
                 </span>
               </div>
-              <p className="text-sm dark:text-zinc-400 text-zinc-600 mt-1">
-                {profile.education.degree} ·{" "}
-                <strong className="dark:text-white text-zinc-900">
-                  CGPA {profile.education.cgpa}
-                </strong>
-              </p>
+
+              <div className="space-y-5">
+                {profile.educationHistory.map((edu, idx) => (
+                  <div
+                    key={edu.id}
+                    className={
+                      idx > 0
+                        ? "pt-4 border-t dark:border-zinc-800/80 border-zinc-200/80"
+                        : ""
+                    }
+                  >
+                    <div className="flex flex-wrap items-baseline justify-between gap-2">
+                      <span className="text-xs font-mono uppercase tracking-wider dark:text-primary-color text-tertiary-color">
+                        {edu.level}
+                      </span>
+                      <span className="text-xs font-mono text-zinc-500">
+                        {edu.period}
+                      </span>
+                    </div>
+                    <div className="flex flex-wrap items-baseline justify-between gap-2 mt-1">
+                      <span className="font-semibold dark:text-zinc-100 text-zinc-900">
+                        {edu.institution}
+                      </span>
+                      <span className="text-xs font-mono font-semibold dark:text-primary-color text-tertiary-color">
+                        {edu.score}
+                      </span>
+                    </div>
+                    <div className="text-xs text-zinc-500 mt-0.5">
+                      {edu.board} · {edu.location}
+                    </div>
+                    <p className="text-xs dark:text-zinc-400 text-zinc-600 mt-1.5 leading-relaxed">
+                      {edu.highlights}
+                    </p>
+                  </div>
+                ))}
+              </div>
             </div>
           </Slide>
         </div>
@@ -90,6 +117,18 @@ export default function About() {
                     <span className="text-zinc-500 block">GRADUATION</span>
                     <span className="dark:text-zinc-200 text-zinc-800 font-semibold">
                       May 2027
+                    </span>
+                  </div>
+                  <div>
+                    <span className="text-zinc-500 block">GRADE X / XII</span>
+                    <span className="dark:text-zinc-200 text-zinc-800 font-semibold">
+                      4.00 / 3.53 GPA
+                    </span>
+                  </div>
+                  <div>
+                    <span className="text-zinc-500 block">ORIGIN</span>
+                    <span className="dark:text-zinc-200 text-zinc-800 font-semibold">
+                      Janakpur, Nepal
                     </span>
                   </div>
                   <div>

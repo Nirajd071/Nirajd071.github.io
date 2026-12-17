@@ -11,6 +11,17 @@ export interface ExperienceItem {
   badge: string;
 }
 
+export interface EducationItem {
+  id: string;
+  level: string;
+  institution: string;
+  board: string;
+  location: string;
+  period: string;
+  score: string;
+  highlights: string;
+}
+
 export type ProjectCategory =
   | "RAG & NLP"
   | "Agents & Industrial AI"
@@ -52,8 +63,9 @@ export const profile = {
   shortName: "Niraj",
   headline: "AI/ML & GenAI Systems Engineer building reliable RAG, agents & backends",
   shortBio:
-    "I'm Niraj Kumar Das, a B.Tech AI & Data Science undergraduate at KPRIET (Expected 2027 · CGPA 8.78) in Coimbatore, India. Guided by a first-principles 'primitives before frameworks' discipline, I build verified systems across clinical knowledge-graph RAG, industrial PLC agents, and real-time telemetry.",
+    "I'm Niraj Kumar Das, a B.Tech AI & Data Science undergraduate at KPRIET (Expected 2027 · CGPA 8.78) from Janakpur, Nepal, based in Coimbatore, India. Guided by a first-principles 'primitives before frameworks' discipline, I build verified systems across clinical knowledge-graph RAG, industrial PLC agents, and real-time telemetry.",
   location: "Coimbatore, Tamil Nadu, India",
+  hometown: "Janakpur, Dhanusha, Nepal",
   email: "nirajd071@gmail.com",
   phone: "+91 7488446174",
   githubUsername: "Nirajd071",
@@ -67,10 +79,56 @@ export const profile = {
     cgpa: "8.78 / 10",
     location: "Coimbatore, India",
   },
+  educationHistory: [
+    {
+      id: "btech-kpriet",
+      level: "B.Tech · Undergraduate",
+      institution: "KPR Institute of Engineering and Technology",
+      board: "Anna University / KPRIET",
+      location: "Coimbatore, Tamil Nadu, India",
+      period: "Oct 2023 – May 2027 (Expected)",
+      score: "CGPA 8.78 / 10",
+      highlights:
+        "Artificial Intelligence & Data Science. Research and full-stack builds spanning clinical RAG (TRIAGE), 7-agent PLC automation, predictive telemetry, and Linux networking.",
+    },
+    {
+      id: "grade-12-slc",
+      level: "Grade XII · School Leaving Certificate (SLC)",
+      institution: "Dhanusha Science Secondary School",
+      board: "National Examinations Board (NEB), Nepal",
+      location: "Janakpur, Dhanusha, Nepal",
+      period: "2079 BS (2022 AD)",
+      score: "GPA 3.53 / 4.00",
+      highlights:
+        "Science & Computer Science stream (27.00 credit hours): A+ in English & Physics; A in Mathematics, Chemistry, Computer Science, and Nepali.",
+    },
+    {
+      id: "grade-10-see",
+      level: "Grade X · Secondary Education Examination (SEE)",
+      institution: "Monastic Secondary Boarding English School",
+      board: "National Examinations Board (NEB), Nepal",
+      location: "Janakpur, Dhanusha, Nepal",
+      period: "2076 BS (2020 AD)",
+      score: "GPA 4.00 / 4.00",
+      highlights:
+        "Earned A+ (4.0) across all 8 subjects including Compulsory Mathematics, Science, Optional I Additional Mathematics, and Optional II Computer Science.",
+    },
+    {
+      id: "grade-8-ble",
+      level: "Grade VIII · Basic Level Examination (BLE)",
+      institution: "Monastic Higher Secondary English Boarding School",
+      board: "Basic Level Examination Board (BLEB)",
+      location: "Janakpur, Dhanusha, Nepal",
+      period: "2074 BS (2018 AD)",
+      score: "GPA 3.31 / 4.00 (Grade A)",
+      highlights:
+        "Strong foundation in Computer/Math/Accounting (A), Mathematics (A), English (A), Nepali (A), and Health & Physical Education (A+).",
+    },
+  ] as EducationItem[],
   fullBioParagraphs: [
-    "I'm an Artificial Intelligence & Data Science undergraduate at KPR Institute of Engineering and Technology (Class of 2027, CGPA 8.78) focused on turning research mechanisms into deterministic, measurable software systems.",
-    "Every flagship system starts from first principles—deriving mathematical constraints and building raw Python, NumPy, PyTorch, or HTTP implementations before introducing frameworks. Across shipped repositories, that discipline powers clinical polarity-aligned RAG (TRIAGE), 7-agent IEC-61131-3 PLC verification loops (iec-plc-copilot), real-time CNC/3D printer anomaly telemetry (MachinexAI), and single-radio Linux networking (gnome-concurrent-hotspot).",
-    "My active 2026–2031 engineering blueprint focuses on Python, FastAPI, TypeScript, PyTorch, evaluation gates, OWASP LLM security, and GPU serving economics (keeping enterprise Java/Spring intentionally queued as a Year 2 post-core track) while evolving existing repositories as living labs rather than abandoned prototypes.",
+    "Originally from Janakpur, Dhanusha, Nepal and now based in Coimbatore, India, I'm an Artificial Intelligence & Data Science undergraduate at KPR Institute of Engineering and Technology (Class of 2027, CGPA 8.78) focused on turning research mechanisms into deterministic, measurable software systems.",
+    "After building a strong quantitative and computing foundation—earning a 4.00/4.00 GPA (A+ across all 8 subjects including Additional Mathematics and Computer Science) in Nepal's SEE Grade X exam and 3.53/4.00 in Grade XII Science—I shifted into building production-oriented AI systems from first principles.",
+    "Across shipped repositories, that discipline powers clinical polarity-aligned RAG (TRIAGE), 7-agent IEC-61131-3 PLC verification loops (iec-plc-copilot), real-time CNC/3D printer anomaly telemetry (MachinexAI), 12-language campus assistance (CampusAI-Hub), and single-radio Linux networking (gnome-concurrent-hotspot).",
   ],
   usageCategories: [
     {
