@@ -6,22 +6,22 @@
   <text x="184" y="124" fill="#33E092" font-family="monospace" font-size="15" font-weight="700" text-anchor="middle">CLINICAL HCAD-RAG</text>
   <text x="96" y="196" fill="#F8FAFC" font-family="sans-serif" font-size="48" font-weight="800">TRIAGE</text>
   <text x="96" y="238" fill="#94A3B8" font-family="sans-serif" font-size="22">[E; R; M] Context Decoupling + PrimeKG Hyperedges + JEV Gate</text>
-  <rect x="96" y="286" width="230" height="118" rx="12" fill="#131C2E" stroke="#22324A"/>
-  <text x="120" y="326" fill="#33E092" font-family="sans-serif" font-size="36" font-weight="800">82.80</text>
-  <text x="120" y="356" fill="#CBD5E1" font-family="sans-serif" font-size="15" font-weight="600">Granite-3.3-8B Overall</text>
-  <text x="120" y="382" fill="#64748B" font-family="monospace" font-size="13">+7.57 vs Dense · 73.3% win</text>
-  <rect x="348" y="286" width="230" height="118" rx="12" fill="#131C2E" stroke="#22324A"/>
-  <text x="372" y="326" fill="#33E092" font-family="sans-serif" font-size="36" font-weight="800">0.0%</text>
-  <text x="372" y="356" fill="#CBD5E1" font-family="sans-serif" font-size="15" font-weight="600">Clinical Polarity Error</text>
-  <text x="372" y="382" fill="#64748B" font-family="monospace" font-size="13">n=140 · 0.99 MRR</text>
-  <rect x="600" y="286" width="230" height="118" rx="12" fill="#131C2E" stroke="#22324A"/>
-  <text x="624" y="326" fill="#38BDF8" font-family="sans-serif" font-size="36" font-weight="800">1.000</text>
-  <text x="624" y="356" fill="#CBD5E1" font-family="sans-serif" font-size="15" font-weight="600">Held-Out Recall@5</text>
-  <text x="624" y="382" fill="#64748B" font-family="monospace" font-size="13">350-word strict budget</text>
-  <rect x="852" y="286" width="252" height="118" rx="12" fill="#131C2E" stroke="#22324A"/>
-  <text x="876" y="326" fill="#F8FAFC" font-family="sans-serif" font-size="36" font-weight="800">43 Suites</text>
-  <text x="876" y="356" fill="#CBD5E1" font-family="sans-serif" font-size="15" font-weight="600">100% Local 4-Bit Ollama</text>
-  <text x="876" y="382" fill="#64748B" font-family="monospace" font-size="13">1.05 s retrieval latency</text>
+  <rect x="96" y="286" width="238" height="118" rx="12" fill="#131C2E" stroke="#22324A"/>
+  <text x="114" y="326" fill="#33E092" font-family="sans-serif" font-size="36" font-weight="800">82.80</text>
+  <text x="114" y="356" fill="#CBD5E1" font-family="sans-serif" font-size="15" font-weight="600">Granite-3.3-8B Overall</text>
+  <text x="114" y="382" fill="#64748B" font-family="monospace" font-size="12">+7.57 vs Dense · 73.3% win</text>
+  <rect x="352" y="286" width="238" height="118" rx="12" fill="#131C2E" stroke="#22324A"/>
+  <text x="370" y="326" fill="#33E092" font-family="sans-serif" font-size="36" font-weight="800">0.0%</text>
+  <text x="370" y="356" fill="#CBD5E1" font-family="sans-serif" font-size="15" font-weight="600">Clinical Polarity Error</text>
+  <text x="370" y="382" fill="#64748B" font-family="monospace" font-size="12">n=140 · 0.99 MRR</text>
+  <rect x="608" y="286" width="238" height="118" rx="12" fill="#131C2E" stroke="#22324A"/>
+  <text x="626" y="326" fill="#38BDF8" font-family="sans-serif" font-size="36" font-weight="800">1.000</text>
+  <text x="626" y="356" fill="#CBD5E1" font-family="sans-serif" font-size="15" font-weight="600">Held-Out Recall@5</text>
+  <text x="626" y="382" fill="#64748B" font-family="monospace" font-size="12">350-word strict budget</text>
+  <rect x="864" y="286" width="240" height="118" rx="12" fill="#131C2E" stroke="#22324A"/>
+  <text x="882" y="326" fill="#F8FAFC" font-family="sans-serif" font-size="36" font-weight="800">43 Suites</text>
+  <text x="882" y="356" fill="#CBD5E1" font-family="sans-serif" font-size="15" font-weight="600">100% Local 4-Bit Ollama</text>
+  <text x="882" y="382" fill="#64748B" font-family="monospace" font-size="12">1.05 s retrieval latency</text>
   <rect x="96" y="446" width="190" height="58" rx="10" fill="#102521" stroke="#33E092" stroke-opacity="0.4"/>
   <text x="191" y="481" fill="#E2E8F0" font-family="monospace" font-size="14" text-anchor="middle">SciSpacy + SapBERT</text>
   <path d="M286 475H338" stroke="#33E092" stroke-width="2"/>

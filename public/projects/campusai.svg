@@ -6,13 +6,13 @@
   <text x="96" y="196" fill="#F8FAFC" font-family="sans-serif" font-size="48" font-weight="800">CampusAI-Hub</text>
   <text x="96" y="238" fill="#94A3B8" font-family="sans-serif" font-size="22">12 Languages · 7 Docker Containers · Web Chat + Telegram Bot</text>
   <rect x="96" y="294" width="488" height="214" rx="12" fill="#121B2B" stroke="#233248"/>
-  <text x="124" y="340" fill="#5EEAD4" font-family="monospace" font-size="15" font-weight="700">4-STAGE LANGUAGE CASCADE</text>
-  <text x="124" y="382" fill="#E2E8F0" font-family="sans-serif" font-size="19">Unicode Script → Pattern Match → Langdetect → FastText</text>
-  <text x="124" y="424" fill="#94A3B8" font-family="monospace" font-size="14">NLLB-200-distilled-600M (:8002) · FastAPI (:8001)</text>
-  <text x="124" y="454" fill="#94A3B8" font-family="monospace" font-size="14">10 Campus Intents · Entity Extraction · Mock/Live ERP</text>
+  <text x="122" y="340" fill="#5EEAD4" font-family="monospace" font-size="15" font-weight="700">4-STAGE LANGUAGE CASCADE</text>
+  <text x="122" y="380" fill="#E2E8F0" font-family="sans-serif" font-size="16" font-weight="600">Unicode → Patterns → Langdetect → FastText</text>
+  <text x="122" y="422" fill="#94A3B8" font-family="monospace" font-size="13">NLLB-200-distilled-600M (:8002) · FastAPI (:8001)</text>
+  <text x="122" y="452" fill="#94A3B8" font-family="monospace" font-size="13">10 Campus Intents · Entity NER · Mock/Live ERP</text>
   <rect x="616" y="294" width="488" height="214" rx="12" fill="#121B2B" stroke="#233248"/>
-  <text x="644" y="340" fill="#33E092" font-family="monospace" font-size="15" font-weight="700">STATEFUL 7-SERVICE STACK</text>
-  <text x="644" y="382" fill="#E2E8F0" font-family="sans-serif" font-size="19">Nginx :3008 → Express :3007 → NLP :8001</text>
-  <text x="644" y="424" fill="#94A3B8" font-family="monospace" font-size="14">PostgreSQL 15 (:5433) · Redis 30m TTL (:6380)</text>
-  <text x="644" y="454" fill="#94A3B8" font-family="monospace" font-size="14">Python Telegram Polling Bot · Auto 10-turn summary</text>
+  <text x="642" y="340" fill="#33E092" font-family="monospace" font-size="15" font-weight="700">STATEFUL 7-SERVICE STACK</text>
+  <text x="642" y="380" fill="#E2E8F0" font-family="sans-serif" font-size="16" font-weight="600">Nginx :3008 → Express :3007 → NLP :8001</text>
+  <text x="642" y="422" fill="#94A3B8" font-family="monospace" font-size="13">PostgreSQL 15 (:5433) · Redis 30m TTL (:6380)</text>
+  <text x="642" y="452" fill="#94A3B8" font-family="monospace" font-size="13">Telegram Polling Bot · 10-turn Auto Summary</text>
 </svg>
