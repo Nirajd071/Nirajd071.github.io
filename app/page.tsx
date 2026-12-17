@@ -1,5 +1,5 @@
 import Link from "next/link";
-import HeroSvg from "./assets/icons/HeroSvg";
+import HeroPortrait from "./components/pages/HeroPortrait";
 import Job from "./components/pages/Job";
 import FeaturedProjects from "./components/pages/FeaturedProjects";
 import Social from "./components/shared/Social";
@@ -38,7 +38,7 @@ export default function Home() {
           </Slide>
         </div>
         <Slide delay={0.14}>
-          <HeroSvg />
+          <HeroPortrait />
         </Slide>
       </section>
 
