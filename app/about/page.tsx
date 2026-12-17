@@ -1,8 +1,15 @@
 import { Metadata } from "next";
-import { BiEnvelope, BiLinkExternal, BiSolidDownload } from "react-icons/bi";
+import Link from "next/link";
+import {
+  BiEnvelope,
+  BiLinkExternal,
+  BiRightArrowAlt,
+  BiSolidDownload,
+} from "react-icons/bi";
 import Usage from "@/app/components/pages/Usage";
 import { Slide } from "@/app/animation/Slide";
 import { profile } from "@/app/data/portfolio";
+import { engineeringPrinciples, masteryProtocol } from "@/app/data/roadmap";
 
 export const metadata: Metadata = {
   title: "About",
@@ -64,7 +71,7 @@ export default function About() {
                   {profile.fullName}
                 </h2>
                 <p className="text-sm dark:text-zinc-400 text-zinc-600 mb-6">
-                  AI/ML &amp; GenAI Systems Engineer · Backend &amp; Python/FastAPI
+                  AI/ML &amp; GenAI Systems Engineer · Python/TS Backend
                 </p>
                 <div className="grid grid-cols-2 gap-3 text-xs font-mono pt-4 border-t dark:border-zinc-800 border-zinc-200">
                   <div>
@@ -129,6 +136,74 @@ export default function About() {
 
       <Slide delay={0.14}>
         <Usage />
+      </Slide>
+
+      <Slide delay={0.16}>
+        <section className="mt-20">
+          <div className="flex flex-wrap items-end justify-between gap-4 mb-8">
+            <div>
+              <span className="text-xs font-mono uppercase tracking-wider dark:text-primary-color text-tertiary-color">
+                Engineering Standards
+              </span>
+              <h2 className="font-incognito text-4xl mt-1 mb-3 font-bold tracking-tight">
+                4-Stage Method &amp; 5-Year Horizon
+              </h2>
+              <p className="dark:text-zinc-400 text-zinc-600 max-w-2xl">
+                How every module moves from raw math and minimal implementations to hardened production repos—without conflating shipped systems with planned milestones.
+              </p>
+            </div>
+            <Link
+              href="/roadmap"
+              className="inline-flex items-center gap-x-1.5 text-sm font-medium dark:text-primary-color text-tertiary-color hover:underline"
+            >
+              View full 2026–2031 Blueprint <BiRightArrowAlt className="text-lg" />
+            </Link>
+          </div>
+
+          <div className="grid md:grid-cols-2 grid-cols-1 gap-6 mb-6">
+            {engineeringPrinciples.map((group) => (
+              <div
+                key={group.heading}
+                className="dark:bg-primary-bg bg-zinc-50 border dark:border-zinc-800 border-zinc-200 rounded-xl p-6"
+              >
+                <h3 className="text-lg font-semibold dark:text-primary-color text-tertiary-color mb-4">
+                  {group.heading}
+                </h3>
+                <ul className="space-y-4">
+                  {group.items.map((item) => (
+                    <li key={item.title}>
+                      <div className="text-sm font-semibold dark:text-white text-zinc-900">
+                        {item.title}
+                      </div>
+                      <div className="text-xs dark:text-zinc-400 text-zinc-600 leading-relaxed mt-0.5">
+                        {item.detail}
+                      </div>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+
+          <div className="grid sm:grid-cols-4 grid-cols-1 gap-4">
+            {masteryProtocol.map((stage) => (
+              <div
+                key={stage.stage}
+                className="dark:bg-primary-bg bg-zinc-50 border dark:border-zinc-800 border-zinc-200 rounded-xl p-5"
+              >
+                <div className="text-xs font-mono dark:text-primary-color text-tertiary-color mb-1">
+                  {stage.stage}
+                </div>
+                <div className="font-incognito text-base font-bold mb-1.5">
+                  {stage.title}
+                </div>
+                <p className="text-xs dark:text-zinc-400 text-zinc-600 leading-relaxed">
+                  {stage.deliverable}
+                </p>
+              </div>
+            ))}
+          </div>
+        </section>
       </Slide>
     </main>
   );

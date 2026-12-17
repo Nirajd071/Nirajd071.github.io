@@ -50,9 +50,9 @@ export interface BlogPostItem {
 export const profile = {
   fullName: "Niraj Kumar Das",
   shortName: "Niraj",
-  headline: "AI & ML Systems Engineer building reliable RAG, agents & backends",
+  headline: "AI/ML & GenAI Systems Engineer building reliable RAG, agents & backends",
   shortBio:
-    "I'm Niraj Kumar Das, a B.Tech AI & Data Science undergraduate at KPRIET (Expected 2027 · CGPA 8.78) based in Coimbatore, India. I design and ship production-oriented GenAI systems—from clinical knowledge-graph RAG and multi-agent industrial copilots to real-time telemetry platforms.",
+    "I'm Niraj Kumar Das, a B.Tech AI & Data Science undergraduate at KPRIET (Expected 2027 · CGPA 8.78) in Coimbatore, India. Guided by a first-principles 'primitives before frameworks' discipline, I build verified systems across clinical knowledge-graph RAG, industrial PLC agents, and real-time telemetry.",
   location: "Coimbatore, Tamil Nadu, India",
   email: "nirajd071@gmail.com",
   phone: "+91 7488446174",
@@ -69,8 +69,8 @@ export const profile = {
   },
   fullBioParagraphs: [
     "I'm an Artificial Intelligence & Data Science undergraduate at KPR Institute of Engineering and Technology (Class of 2027, CGPA 8.78) focused on turning research mechanisms into deterministic, measurable software systems.",
-    "Rather than treating LLMs as thin API wrappers, I build from first principles—designing gated clinical RAG architectures with explicit polarity alignment (TRIAGE), 7-agent IEC-61131-3 PLC verification loops (iec-plc-copilot), real-time CNC/3D printer diagnostic engines (MachinexAI), and Linux networking tools (gnome-concurrent-hotspot).",
-    "I work primarily with Python, FastAPI, PyTorch, LangGraph, FAISS/ChromaDB, PostgreSQL, Redis, Docker, and TypeScript—always pairing models with automated evaluation suites, strict validation schemas, and failure-mode documentation.",
+    "Every flagship system starts from first principles—deriving mathematical constraints and building raw Python, NumPy, PyTorch, or HTTP implementations before introducing frameworks. Across shipped repositories, that discipline powers clinical polarity-aligned RAG (TRIAGE), 7-agent IEC-61131-3 PLC verification loops (iec-plc-copilot), real-time CNC/3D printer anomaly telemetry (MachinexAI), and single-radio Linux networking (gnome-concurrent-hotspot).",
+    "My active 2026–2031 engineering blueprint focuses on Python, FastAPI, TypeScript, PyTorch, evaluation gates, OWASP LLM security, and GPU serving economics (keeping enterprise Java/Spring intentionally queued as a Year 2 post-core track) while evolving existing repositories as living labs rather than abandoned prototypes.",
   ],
   usageCategories: [
     {

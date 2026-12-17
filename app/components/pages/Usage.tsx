@@ -5,10 +5,10 @@ export default function Usage() {
     <section className="mt-20">
       <div className="mb-8">
         <h2 className="font-incognito text-4xl mb-3 font-bold tracking-tight">
-          Engineering Stack &amp; Tools
+          Verified Shipped Stack &amp; Tools
         </h2>
         <p className="dark:text-zinc-400 text-zinc-600 max-w-2xl">
-          Core frameworks, retrieval engines, infrastructure tools, and languages I build with daily.
+          Core frameworks, retrieval engines, and infrastructure tools running in shipped repositories today. Upcoming 2026–2031 stack targets (vLLM, Kubernetes/Terraform, Temporal, Java Spring) are tracked separately on the Blueprint page.
         </p>
       </div>
 

@@ -3,8 +3,14 @@ import Link from "next/link";
 import { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { projects } from "@/app/data/portfolio";
+import { getLivingLabEvolution } from "@/app/data/roadmap";
 import { Slide } from "@/app/animation/Slide";
-import { BiLeftArrowAlt, BiLinkExternal, BiLogoGithub } from "react-icons/bi";
+import {
+  BiLeftArrowAlt,
+  BiLinkExternal,
+  BiLogoGithub,
+  BiRightArrowAlt,
+} from "react-icons/bi";
 
 type Props = {
   params: {
@@ -29,6 +35,7 @@ export function generateMetadata({ params }: Props): Metadata {
 export default function ProjectDetail({ params }: Props) {
   const project = projects.find((item) => item.slug === params.slug);
   if (!project) notFound();
+  const livingLab = getLivingLabEvolution(project.slug);
 
   return (
     <main className="max-w-5xl mx-auto md:px-16 px-6">
@@ -43,9 +50,19 @@ export default function ProjectDetail({ params }: Props) {
 
           <div className="flex items-start justify-between flex-wrap gap-4 mb-4">
             <div>
-              <span className="text-xs font-mono uppercase tracking-wider dark:text-primary-color text-tertiary-color">
-                {project.category}
-              </span>
+              <div className="flex flex-wrap items-center gap-2 mb-1.5">
+                <span className="text-xs font-mono uppercase tracking-wider dark:text-primary-color text-tertiary-color">
+                  {project.category}
+                </span>
+                <span className="text-[11px] font-mono uppercase px-2 py-0.5 rounded dark:bg-primary-color/10 bg-tertiary-color/10 dark:text-primary-color text-tertiary-color border dark:border-primary-color/25 border-tertiary-color/25">
+                  Shipped Today
+                </span>
+                {livingLab && (
+                  <span className="text-[11px] font-mono px-2 py-0.5 rounded dark:bg-zinc-800 bg-zinc-200 dark:text-zinc-300 text-zinc-700">
+                    Living Lab: {livingLab.domainEdge}
+                  </span>
+                )}
+              </div>
               <h1 className="font-incognito font-black tracking-tight sm:text-5xl text-3xl mt-1">
                 {project.name}
               </h1>
@@ -136,7 +153,7 @@ export default function ProjectDetail({ params }: Props) {
 
           <section>
             <h2 className="font-incognito text-2xl font-bold dark:text-white text-zinc-900 mb-3">
-              Tech Stack
+              Tech Stack (Shipped)
             </h2>
             <div className="flex flex-wrap gap-2">
               {project.stack.map((tech) => (
@@ -149,6 +166,50 @@ export default function ProjectDetail({ params }: Props) {
               ))}
             </div>
           </section>
+
+          {livingLab && (
+            <section className="rounded-xl p-6 dark:bg-primary-bg bg-zinc-50 border dark:border-zinc-800 border-zinc-200">
+              <div className="flex flex-wrap items-center justify-between gap-3 mb-4">
+                <div>
+                  <span className="inline-block text-[11px] font-mono uppercase tracking-wider px-2.5 py-0.5 rounded-full dark:bg-amber-500/10 bg-amber-500/15 dark:text-amber-300 text-amber-700 border dark:border-amber-500/30 border-amber-500/30 mb-2">
+                    Planned Milestones · Not Yet Built
+                  </span>
+                  <h2 className="font-incognito text-2xl font-bold dark:text-white text-zinc-900">
+                    2026–2031 Living Lab Upgrades
+                  </h2>
+                </div>
+                <Link
+                  href="/roadmap"
+                  className="inline-flex items-center gap-x-1 text-sm font-medium dark:text-primary-color text-tertiary-color hover:underline"
+                >
+                  Full Flagship Matrix <BiRightArrowAlt />
+                </Link>
+              </div>
+              <p className="text-xs dark:text-zinc-400 text-zinc-600 mb-4">
+                Instead of building throwaway toy demos, future curriculum phases layer evaluation gates, security red-teaming, durable orchestration, and serving benchmarks directly onto this repository:
+              </p>
+              <div className="grid sm:grid-cols-2 grid-cols-1 gap-3">
+                {livingLab.plannedUpgrades.map((upgrade) => (
+                  <div
+                    key={upgrade.level}
+                    className="p-4 rounded-lg dark:bg-zinc-900/60 bg-white border dark:border-zinc-800 border-zinc-200"
+                  >
+                    <div className="flex items-center justify-between gap-2 mb-1">
+                      <span className="text-xs font-mono font-semibold dark:text-primary-color text-tertiary-color">
+                        {upgrade.phase}
+                      </span>
+                      <span className="text-[11px] font-mono text-zinc-500">
+                        {upgrade.level}
+                      </span>
+                    </div>
+                    <p className="text-xs dark:text-zinc-300 text-zinc-700 leading-relaxed">
+                      {upgrade.milestone}
+                    </p>
+                  </div>
+                ))}
+              </div>
+            </section>
+          )}
         </div>
       </Slide>
     </main>

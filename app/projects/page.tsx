@@ -14,7 +14,7 @@ export default function ProjectsPage() {
     <main className="max-w-7xl mx-auto md:px-16 px-6">
       <PageHeading
         title="Projects"
-        description="Every repository here is public, MIT-licensed, and built end-to-end—spanning gated clinical RAG, multi-agent PLC code generation, predictive IoT telemetry, multilingual NLLB services, and Linux kernel-level networking."
+        description="Every repository here is public, MIT-licensed, and built end-to-end—spanning gated clinical RAG, multi-agent PLC code generation, predictive IoT telemetry, multilingual NLLB services, and Linux kernel-level networking. Metrics reflect shipped code; AI flagship pages also outline planned 2026–2031 Living Lab upgrades separately."
       />
 
       <Slide delay={0.1}>
