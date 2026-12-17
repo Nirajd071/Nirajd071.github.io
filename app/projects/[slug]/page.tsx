@@ -1,0 +1,156 @@
+import Image from "next/image";
+import Link from "next/link";
+import { Metadata } from "next";
+import { notFound } from "next/navigation";
+import { projects } from "@/app/data/portfolio";
+import { Slide } from "@/app/animation/Slide";
+import { BiLeftArrowAlt, BiLinkExternal, BiLogoGithub } from "react-icons/bi";
+
+type Props = {
+  params: {
+    slug: string;
+  };
+};
+
+export function generateStaticParams() {
+  return projects.map((project) => ({ slug: project.slug }));
+}
+
+export function generateMetadata({ params }: Props): Metadata {
+  const project = projects.find((item) => item.slug === params.slug);
+  if (!project) return { title: "Project Not Found" };
+
+  return {
+    title: project.name,
+    description: project.tagline,
+  };
+}
+
+export default function ProjectDetail({ params }: Props) {
+  const project = projects.find((item) => item.slug === params.slug);
+  if (!project) notFound();
+
+  return (
+    <main className="max-w-5xl mx-auto md:px-16 px-6">
+      <Slide>
+        <div className="mb-8">
+          <Link
+            href="/projects"
+            className="inline-flex items-center gap-x-1.5 text-sm dark:text-zinc-400 text-zinc-600 hover:dark:text-primary-color hover:text-tertiary-color mb-6"
+          >
+            <BiLeftArrowAlt className="text-lg" /> Back to Projects
+          </Link>
+
+          <div className="flex items-start justify-between flex-wrap gap-4 mb-4">
+            <div>
+              <span className="text-xs font-mono uppercase tracking-wider dark:text-primary-color text-tertiary-color">
+                {project.category}
+              </span>
+              <h1 className="font-incognito font-black tracking-tight sm:text-5xl text-3xl mt-1">
+                {project.name}
+              </h1>
+            </div>
+
+            <div className="flex items-center gap-x-2">
+              {project.liveUrl && (
+                <a
+                  href={project.liveUrl}
+                  rel="noreferrer noopener"
+                  target="_blank"
+                  className="flex items-center gap-x-2 dark:bg-primary-bg bg-zinc-100 dark:text-white text-zinc-800 border dark:border-zinc-800 border-zinc-200 hover:dark:border-zinc-600 hover:border-zinc-300 rounded-md px-4 py-2 text-sm font-medium duration-200"
+                >
+                  <BiLinkExternal aria-hidden="true" /> Live Demo
+                </a>
+              )}
+              <a
+                href={project.repoUrl}
+                rel="noreferrer noopener"
+                target="_blank"
+                className="flex items-center gap-x-2 dark:bg-secondary-color bg-tertiary-color dark:text-zinc-900 text-white rounded-md px-4 py-2 text-sm font-semibold duration-200 hover:opacity-90"
+              >
+                <BiLogoGithub aria-hidden="true" className="text-lg" /> View on GitHub
+              </a>
+            </div>
+          </div>
+
+          <p className="text-base dark:text-zinc-400 text-zinc-600 leading-relaxed max-w-3xl">
+            {project.tagline}
+          </p>
+        </div>
+
+        <div className="relative w-full aspect-[1200/630] rounded-xl overflow-hidden border dark:border-zinc-800 border-zinc-200 mb-8 bg-zinc-950">
+          <Image
+            src={project.coverImage}
+            alt={project.name}
+            fill
+            className="object-cover"
+            priority
+          />
+        </div>
+
+        <div className="grid sm:grid-cols-4 grid-cols-2 gap-3 mb-10">
+          {project.metrics.map((metric) => (
+            <div
+              key={metric.label}
+              className="dark:bg-primary-bg bg-zinc-50 border dark:border-zinc-800 border-zinc-200 rounded-lg p-4"
+            >
+              <div className="font-incognito text-xl font-bold dark:text-primary-color text-tertiary-color">
+                {metric.value}
+              </div>
+              <div className="text-xs dark:text-zinc-400 text-zinc-600 mt-1">
+                {metric.label}
+              </div>
+            </div>
+          ))}
+        </div>
+
+        <div className="space-y-8 dark:text-zinc-300 text-zinc-700 leading-relaxed">
+          <section>
+            <h2 className="font-incognito text-2xl font-bold dark:text-white text-zinc-900 mb-3">
+              Problem &amp; Overview
+            </h2>
+            <p className="dark:text-zinc-400 text-zinc-600">{project.overview}</p>
+          </section>
+
+          <section>
+            <h2 className="font-incognito text-2xl font-bold dark:text-white text-zinc-900 mb-3">
+              Architecture &amp; Engineering Decisions
+            </h2>
+            <ul className="space-y-2.5 list-disc pl-5 dark:text-zinc-400 text-zinc-600">
+              {project.architecture.map((item, idx) => (
+                <li key={idx}>{item}</li>
+              ))}
+            </ul>
+          </section>
+
+          <section>
+            <h2 className="font-incognito text-2xl font-bold dark:text-white text-zinc-900 mb-3">
+              Verification &amp; Results
+            </h2>
+            <ul className="space-y-2.5 list-disc pl-5 dark:text-zinc-400 text-zinc-600">
+              {project.verification.map((item, idx) => (
+                <li key={idx}>{item}</li>
+              ))}
+            </ul>
+          </section>
+
+          <section>
+            <h2 className="font-incognito text-2xl font-bold dark:text-white text-zinc-900 mb-3">
+              Tech Stack
+            </h2>
+            <div className="flex flex-wrap gap-2">
+              {project.stack.map((tech) => (
+                <span
+                  key={tech}
+                  className="text-xs font-mono px-3 py-1 rounded-md dark:bg-primary-bg bg-zinc-100 border dark:border-zinc-800 border-zinc-200 dark:text-zinc-200 text-zinc-800"
+                >
+                  {tech}
+                </span>
+              ))}
+            </div>
+          </section>
+        </div>
+      </Slide>
+    </main>
+  );
+}

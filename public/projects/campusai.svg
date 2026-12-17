@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#090D14"/>
+  <rect x="64" y="64" width="1072" height="502" rx="18" fill="#0E1522" stroke="#1E2D42" stroke-width="1.5"/>
+  <rect x="96" y="102" width="246" height="34" rx="17" fill="#2DD4BF" fill-opacity="0.14" stroke="#2DD4BF" stroke-opacity="0.45"/>
+  <text x="219" y="124" fill="#5EEAD4" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle">MULTILINGUAL NLLB-200 RAG</text>
+  <text x="96" y="196" fill="#F8FAFC" font-family="sans-serif" font-size="48" font-weight="800">CampusAI-Hub</text>
+  <text x="96" y="238" fill="#94A3B8" font-family="sans-serif" font-size="22">12 Languages · 7 Docker Containers · Web Chat + Telegram Bot</text>
+  <rect x="96" y="294" width="488" height="214" rx="12" fill="#121B2B" stroke="#233248"/>
+  <text x="124" y="340" fill="#5EEAD4" font-family="monospace" font-size="15" font-weight="700">4-STAGE LANGUAGE CASCADE</text>
+  <text x="124" y="382" fill="#E2E8F0" font-family="sans-serif" font-size="19">Unicode Script → Pattern Match → Langdetect → FastText</text>
+  <text x="124" y="424" fill="#94A3B8" font-family="monospace" font-size="14">NLLB-200-distilled-600M (:8002) · FastAPI (:8001)</text>
+  <text x="124" y="454" fill="#94A3B8" font-family="monospace" font-size="14">10 Campus Intents · Entity Extraction · Mock/Live ERP</text>
+  <rect x="616" y="294" width="488" height="214" rx="12" fill="#121B2B" stroke="#233248"/>
+  <text x="644" y="340" fill="#33E092" font-family="monospace" font-size="15" font-weight="700">STATEFUL 7-SERVICE STACK</text>
+  <text x="644" y="382" fill="#E2E8F0" font-family="sans-serif" font-size="19">Nginx :3008 → Express :3007 → NLP :8001</text>
+  <text x="644" y="424" fill="#94A3B8" font-family="monospace" font-size="14">PostgreSQL 15 (:5433) · Redis 30m TTL (:6380)</text>
+  <text x="644" y="454" fill="#94A3B8" font-family="monospace" font-size="14">Python Telegram Polling Bot · Auto 10-turn summary</text>
+</svg>
