@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { projects } from "@/app/data/portfolio";
-import { getLivingLabEvolution } from "@/app/data/roadmap";
+import { getLivingLabEvolution } from "@/app/data/standards";
 import { Slide } from "@/app/animation/Slide";
 import { BiRightArrowAlt } from "react-icons/bi";
 
@@ -52,7 +52,7 @@ export default function FeaturedProjects() {
                         </h3>
                         <span className="text-xs font-mono text-zinc-500">
                           {project.category}
-                          {lab ? ` · ${lab.plannedUpgrades.length} Roadmap Upgrades` : ""}
+                          {lab ? " · Living Lab" : ""}
                         </span>
                       </div>
                     </div>

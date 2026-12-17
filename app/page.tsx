@@ -6,7 +6,7 @@ import Social from "./components/shared/Social";
 import { Slide } from "./animation/Slide";
 import GithubCalendarComponent from "./components/pages/GithubCalendarComponent";
 import { profile } from "./data/portfolio";
-import { blueprintOverview, masteryProtocol } from "./data/roadmap";
+import { engineeringFocus, masteryProtocol } from "./data/standards";
 import { BiRightArrowAlt } from "react-icons/bi";
 
 export default function Home() {
@@ -20,10 +20,10 @@ export default function Home() {
                 B.Tech AI &amp; DS · KPRIET &apos;27 · CGPA 8.78
               </span>
               <Link
-                href="/roadmap"
+                href="/projects"
                 className="inline-flex items-center gap-x-1 text-xs font-mono px-3 py-1 rounded-full dark:bg-primary-bg bg-zinc-100 border dark:border-zinc-800 border-zinc-200 dark:text-zinc-300 text-zinc-700 hover:dark:border-primary-color/50 hover:border-tertiary-color/50 duration-150"
               >
-                2026–2031 Blueprint <BiRightArrowAlt />
+                7 Shipped Systems <BiRightArrowAlt />
               </Link>
             </div>
             <h1 className="font-incognito font-semibold tracking-tight text-3xl sm:text-5xl mb-6 lg:leading-[3.7rem] leading-tight">
@@ -50,20 +50,20 @@ export default function Home() {
           <div className="flex flex-wrap items-end justify-between gap-4 mb-10">
             <div>
               <span className="inline-block text-xs font-mono uppercase tracking-wider dark:text-primary-color text-tertiary-color mb-2">
-                {blueprintOverview.horizon} Engineering Architecture
+                Engineering Methodology
               </span>
               <h2 className="font-incognito text-4xl font-bold tracking-tight mb-3">
                 First-Principles Protocol &amp; Living Labs
               </h2>
               <p className="dark:text-zinc-400 text-zinc-600 max-w-2xl">
-                Every flagship repository follows a 4-stage methodology—raw primitives before frameworks, deliberate failure injection, and scheduled roadmap evolution rather than throwaway demos.
+                Every flagship repository follows a 4-stage methodology—raw primitives before frameworks, deliberate failure injection, and incremental production hardening rather than throwaway demos.
               </p>
             </div>
             <Link
-              href="/roadmap"
+              href="/projects#evolution"
               className="inline-flex items-center gap-x-1.5 text-sm font-medium dark:text-primary-color text-tertiary-color hover:underline"
             >
-              Read full 5-year blueprint <BiRightArrowAlt className="text-lg" />
+              Inspect portfolio standards <BiRightArrowAlt className="text-lg" />
             </Link>
           </div>
         </Slide>
@@ -75,14 +75,9 @@ export default function Home() {
                 key={step.stage}
                 className="dark:bg-primary-bg bg-zinc-50 border dark:border-zinc-800 border-zinc-200 rounded-xl p-5"
               >
-                <div className="flex items-center justify-between mb-2">
-                  <span className="text-xs font-mono font-semibold dark:text-primary-color text-tertiary-color">
-                    {step.stage}
-                  </span>
-                  <span className="text-[11px] font-mono text-zinc-500">
-                    {step.allocation}
-                  </span>
-                </div>
+                <span className="inline-block text-xs font-mono font-semibold dark:text-primary-color text-tertiary-color mb-2">
+                  {step.stage}
+                </span>
                 <h3 className="font-incognito text-lg font-bold mb-2">
                   {step.title}
                 </h3>
@@ -96,20 +91,20 @@ export default function Home() {
           <div className="dark:bg-primary-bg bg-zinc-50 border dark:border-zinc-800 border-zinc-200 rounded-xl p-6 flex lg:flex-row flex-col lg:items-center justify-between gap-6">
             <div className="max-w-3xl">
               <span className="inline-block text-xs font-mono uppercase tracking-wider dark:text-primary-color text-tertiary-color mb-1">
-                {blueprintOverview.nicheEdge.badge}
+                {engineeringFocus.nicheEdge.badge}
               </span>
               <h3 className="font-incognito text-xl font-bold mb-1.5">
-                {blueprintOverview.nicheEdge.title}
+                {engineeringFocus.nicheEdge.title}
               </h3>
               <p className="text-sm dark:text-zinc-400 text-zinc-600 leading-relaxed">
-                {blueprintOverview.nicheEdge.description}
+                {engineeringFocus.nicheEdge.description}
               </p>
             </div>
             <Link
-              href="/roadmap"
+              href="/projects"
               className="flex-shrink-0 inline-flex items-center justify-center gap-x-2 px-5 py-2.5 rounded-lg dark:bg-secondary-color bg-tertiary-color dark:text-zinc-900 text-white text-sm font-semibold hover:opacity-90 duration-150"
             >
-              Explore Roadmap <BiRightArrowAlt className="text-lg" />
+              Explore Projects <BiRightArrowAlt className="text-lg" />
             </Link>
           </div>
         </Slide>

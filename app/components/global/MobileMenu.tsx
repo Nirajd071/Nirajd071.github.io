@@ -6,7 +6,6 @@ import {
   HiBeaker,
   HiBookmarkAlt,
   HiDocumentText,
-  HiMap,
   HiOutlineX,
   HiUser,
 } from "react-icons/hi";
@@ -18,7 +17,6 @@ export default function MobileMenu() {
     { title: "About", href: "/about", icon: HiUser, external: false },
     { title: "Projects", href: "/projects", icon: HiBeaker, external: false },
     { title: "Notes", href: "/blog", icon: HiBookmarkAlt, external: false },
-    { title: "Roadmap", href: "/roadmap", icon: HiMap, external: false },
     {
       title: "Resume",
       href: "/resume/Niraj_Kumar_Das_Resume.pdf",

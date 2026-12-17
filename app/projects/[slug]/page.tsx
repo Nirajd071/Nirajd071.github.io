@@ -3,7 +3,7 @@ import Link from "next/link";
 import { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { projects } from "@/app/data/portfolio";
-import { getLivingLabEvolution } from "@/app/data/roadmap";
+import { getLivingLabEvolution } from "@/app/data/standards";
 import { Slide } from "@/app/animation/Slide";
 import {
   BiLeftArrowAlt,
@@ -175,31 +175,31 @@ export default function ProjectDetail({ params }: Props) {
                     Planned Milestones · Not Yet Built
                   </span>
                   <h2 className="font-incognito text-2xl font-bold dark:text-white text-zinc-900">
-                    2026–2031 Living Lab Upgrades
+                    Living Lab Evolution Upgrades
                   </h2>
                 </div>
                 <Link
-                  href="/roadmap"
+                  href="/projects#evolution"
                   className="inline-flex items-center gap-x-1 text-sm font-medium dark:text-primary-color text-tertiary-color hover:underline"
                 >
-                  Full Flagship Matrix <BiRightArrowAlt />
+                  All Flagships &amp; Standards <BiRightArrowAlt />
                 </Link>
               </div>
               <p className="text-xs dark:text-zinc-400 text-zinc-600 mb-4">
-                Instead of building throwaway toy demos, future curriculum phases layer evaluation gates, security red-teaming, durable orchestration, and serving benchmarks directly onto this repository:
+                Instead of building throwaway toy demos, upcoming engineering iterations layer evaluation gates, security red-teaming, durable orchestration, and serving benchmarks directly onto this repository:
               </p>
               <div className="grid sm:grid-cols-2 grid-cols-1 gap-3">
                 {livingLab.plannedUpgrades.map((upgrade) => (
                   <div
-                    key={upgrade.level}
+                    key={upgrade.focusArea}
                     className="p-4 rounded-lg dark:bg-zinc-900/60 bg-white border dark:border-zinc-800 border-zinc-200"
                   >
                     <div className="flex items-center justify-between gap-2 mb-1">
                       <span className="text-xs font-mono font-semibold dark:text-primary-color text-tertiary-color">
-                        {upgrade.phase}
+                        {upgrade.track}
                       </span>
                       <span className="text-[11px] font-mono text-zinc-500">
-                        {upgrade.level}
+                        {upgrade.focusArea}
                       </span>
                     </div>
                     <p className="text-xs dark:text-zinc-300 text-zinc-700 leading-relaxed">

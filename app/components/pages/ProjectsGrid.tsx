@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useState } from "react";
 import { projects, type ProjectCategory } from "@/app/data/portfolio";
-import { getLivingLabEvolution } from "@/app/data/roadmap";
+import { getLivingLabEvolution } from "@/app/data/standards";
 import { BiLogoGithub, BiRightArrowAlt } from "react-icons/bi";
 
 const categories: Array<"All" | ProjectCategory> = [

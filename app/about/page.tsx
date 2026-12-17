@@ -9,7 +9,7 @@ import {
 import Usage from "@/app/components/pages/Usage";
 import { Slide } from "@/app/animation/Slide";
 import { profile } from "@/app/data/portfolio";
-import { engineeringPrinciples, masteryProtocol } from "@/app/data/roadmap";
+import { engineeringPrinciples, masteryProtocol } from "@/app/data/standards";
 
 export const metadata: Metadata = {
   title: "About",
@@ -185,17 +185,17 @@ export default function About() {
                 Engineering Standards
               </span>
               <h2 className="font-incognito text-4xl mt-1 mb-3 font-bold tracking-tight">
-                4-Stage Method &amp; 5-Year Horizon
+                4-Stage Engineering Protocol &amp; Standards
               </h2>
               <p className="dark:text-zinc-400 text-zinc-600 max-w-2xl">
-                How every module moves from raw math and minimal implementations to hardened production repos—without conflating shipped systems with planned milestones.
+                How every repository moves from raw math and minimal implementations to hardened production code—without conflating shipped systems with planned upgrades.
               </p>
             </div>
             <Link
-              href="/roadmap"
+              href="/projects#evolution"
               className="inline-flex items-center gap-x-1.5 text-sm font-medium dark:text-primary-color text-tertiary-color hover:underline"
             >
-              View full 2026–2031 Blueprint <BiRightArrowAlt className="text-lg" />
+              View Living Labs &amp; Standards <BiRightArrowAlt className="text-lg" />
             </Link>
           </div>
 

@@ -8,7 +8,6 @@ export default function Navbar() {
     { title: "About", href: "/about", external: false },
     { title: "Projects", href: "/projects", external: false },
     { title: "Notes", href: "/blog", external: false },
-    { title: "Roadmap", href: "/roadmap", external: false },
     {
       title: "Resume",
       href: "/resume/Niraj_Kumar_Das_Resume.pdf",
