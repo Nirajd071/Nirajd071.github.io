@@ -70,7 +70,7 @@ export const profile = {
   phone: "+91 7488446174",
   githubUsername: "Nirajd071",
   githubJoinYear: 2023,
-  portfolioUrl: "https://nirajd071.github.io",
+  portfolioUrl: "https://nirajkumardas.com.np",
   resumePath: "/resume/Niraj_Kumar_Das_Resume.pdf",
   education: {
     institution: "KPR Institute of Engineering and Technology",

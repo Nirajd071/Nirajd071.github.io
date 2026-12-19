@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://nirajd071.github.io/sitemap.xml
+Sitemap: https://nirajkumardas.com.np/sitemap.xml

@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: `${profile.fullName} | AI/ML & GenAI Systems Engineer`,
     url: profile.portfolioUrl,
-    siteName: "nirajd071.github.io",
+    siteName: "nirajkumardas.com.np",
     locale: "en_US",
     type: "website",
     description: profile.shortBio,
